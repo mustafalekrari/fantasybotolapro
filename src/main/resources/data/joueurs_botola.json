@@ -1,0 +1,2276 @@
+{
+  "clubs": [
+    {
+      "nom": "Raja Casablanca",
+      "ville": "Casablanca",
+      "stade": "Stade Mohamed V",
+      "joueurs": [
+        {
+          "nom": "Saidi",
+          "prenom": "Youssef",
+          "poste": "GK",
+          "numero": 1,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 1757978
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Mohamed",
+          "poste": "GK",
+          "numero": 2,
+          "age": 33,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 1539635
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 27,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 3054580
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Mehdi",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 24,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 3286592
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Omar",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 24,
+          "nationalite": "Mali",
+          "valeurMarchande": 2602747
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Omar",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2592713
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Mehdi",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 33,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 4095777
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Ismail",
+          "poste": "MID",
+          "numero": 8,
+          "age": 19,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4860211
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Hamza",
+          "poste": "MID",
+          "numero": 9,
+          "age": 25,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 5241679
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Soufiane",
+          "poste": "MID",
+          "numero": 10,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4864758
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Omar",
+          "poste": "MID",
+          "numero": 11,
+          "age": 19,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3585296
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Youssef",
+          "poste": "MID",
+          "numero": 12,
+          "age": 26,
+          "nationalite": "Mali",
+          "valeurMarchande": 4486820
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Hamza",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 23,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4113730
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Mohamed",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5703889
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Ismail",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 7443859
+        }
+      ]
+    },
+    {
+      "nom": "Wydad Casablanca",
+      "ville": "Casablanca",
+      "stade": "Stade Mohamed V",
+      "joueurs": [
+        {
+          "nom": "Alaoui",
+          "prenom": "Mohamed",
+          "poste": "GK",
+          "numero": 1,
+          "age": 22,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2789749
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Soufiane",
+          "poste": "GK",
+          "numero": 2,
+          "age": 35,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 1586910
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Soufiane",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2510589
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Achraf",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3921976
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Anas",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 21,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3510056
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Bilal",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2892936
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Zakaria",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2279772
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Soufiane",
+          "poste": "MID",
+          "numero": 8,
+          "age": 21,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5489049
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Ayoub",
+          "poste": "MID",
+          "numero": 9,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3775445
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Youssef",
+          "poste": "MID",
+          "numero": 10,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4049262
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 11,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6001043
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Mehdi",
+          "poste": "MID",
+          "numero": 12,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6391867
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Youssef",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 27,
+          "nationalite": "Mali",
+          "valeurMarchande": 8608648
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Bilal",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 25,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 7132611
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Soufiane",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 24,
+          "nationalite": "Maroc",
+          "valeurMarchande": 7177848
+        }
+      ]
+    },
+    {
+      "nom": "FAR Rabat",
+      "ville": "Rabat",
+      "stade": "Stade Moulay Abdellah",
+      "joueurs": [
+        {
+          "nom": "Rahimi",
+          "prenom": "Mohamed",
+          "poste": "GK",
+          "numero": 1,
+          "age": 29,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2213848
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Ayoub",
+          "poste": "GK",
+          "numero": 2,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 1592681
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Achraf",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 22,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 4298243
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Soufiane",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4537416
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Achraf",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 33,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4285515
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Hamza",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 29,
+          "nationalite": "Mali",
+          "valeurMarchande": 4621127
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Ayoub",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4894489
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Anas",
+          "poste": "MID",
+          "numero": 8,
+          "age": 23,
+          "nationalite": "Mali",
+          "valeurMarchande": 5224264
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Soufiane",
+          "poste": "MID",
+          "numero": 9,
+          "age": 19,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 6006534
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Bilal",
+          "poste": "MID",
+          "numero": 10,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4871148
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Hamza",
+          "poste": "MID",
+          "numero": 11,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6601283
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Zakaria",
+          "poste": "MID",
+          "numero": 12,
+          "age": 24,
+          "nationalite": "Mali",
+          "valeurMarchande": 6824676
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Ayoub",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 34,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 8583020
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Omar",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 32,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 7128256
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Omar",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 20,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 5565663
+        }
+      ]
+    },
+    {
+      "nom": "Renaissance Berkane",
+      "ville": "Berkane",
+      "stade": "Stade Municipal de Berkane",
+      "joueurs": [
+        {
+          "nom": "Haddad",
+          "prenom": "Ayoub",
+          "poste": "GK",
+          "numero": 1,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2136720
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Omar",
+          "poste": "GK",
+          "numero": 2,
+          "age": 35,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 1575365
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Bilal",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 21,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3922325
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3120852
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Youssef",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4983408
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 32,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4916706
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Achraf",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4566967
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Mehdi",
+          "poste": "MID",
+          "numero": 8,
+          "age": 23,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3369717
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 9,
+          "age": 23,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4125244
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Youssef",
+          "poste": "MID",
+          "numero": 10,
+          "age": 26,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6407138
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Anas",
+          "poste": "MID",
+          "numero": 11,
+          "age": 25,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 5184156
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Soufiane",
+          "poste": "MID",
+          "numero": 12,
+          "age": 26,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6181334
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Omar",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6883040
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Bilal",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 23,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 5597671
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Omar",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 21,
+          "nationalite": "Mali",
+          "valeurMarchande": 8380444
+        }
+      ]
+    },
+    {
+      "nom": "Maghreb Fès",
+      "ville": "Fès",
+      "stade": "Complexe Sportif de Fès",
+      "joueurs": [
+        {
+          "nom": "Lahcen",
+          "prenom": "Ayoub",
+          "poste": "GK",
+          "numero": 1,
+          "age": 29,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2693887
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Bilal",
+          "poste": "GK",
+          "numero": 2,
+          "age": 31,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 2838558
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Hamza",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2056970
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Hamza",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 22,
+          "nationalite": "Mali",
+          "valeurMarchande": 2799380
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Achraf",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 23,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3396406
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Soufiane",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 33,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 2070669
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Omar",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2934153
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Bilal",
+          "poste": "MID",
+          "numero": 8,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6818770
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Omar",
+          "poste": "MID",
+          "numero": 9,
+          "age": 26,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 4817148
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Soufiane",
+          "poste": "MID",
+          "numero": 10,
+          "age": 21,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4530644
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 11,
+          "age": 22,
+          "nationalite": "Mali",
+          "valeurMarchande": 3528175
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Mehdi",
+          "poste": "MID",
+          "numero": 12,
+          "age": 26,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5106537
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Youssef",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 22,
+          "nationalite": "Maroc",
+          "valeurMarchande": 7253204
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Ismail",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 34,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4676472
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Achraf",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 26,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 5907734
+        }
+      ]
+    },
+    {
+      "nom": "Hassania Agadir",
+      "ville": "Agadir",
+      "stade": "Stade Adrar",
+      "joueurs": [
+        {
+          "nom": "Alaoui",
+          "prenom": "Ismail",
+          "poste": "GK",
+          "numero": 1,
+          "age": 29,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2939558
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Bilal",
+          "poste": "GK",
+          "numero": 2,
+          "age": 24,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2568669
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Ismail",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 29,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2324127
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Ismail",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 24,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 2881871
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Ayoub",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 32,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 3095398
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 31,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 3893766
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Omar",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2267691
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Zakaria",
+          "poste": "MID",
+          "numero": 8,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4620463
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Ismail",
+          "poste": "MID",
+          "numero": 9,
+          "age": 23,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6402580
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 10,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3549248
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Mohamed",
+          "poste": "MID",
+          "numero": 11,
+          "age": 26,
+          "nationalite": "Mali",
+          "valeurMarchande": 3291918
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Zakaria",
+          "poste": "MID",
+          "numero": 12,
+          "age": 26,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 4797029
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Youssef",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 30,
+          "nationalite": "Mali",
+          "valeurMarchande": 7119955
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Ismail",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 34,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6782243
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Ayoub",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5950003
+        }
+      ]
+    },
+    {
+      "nom": "Olympique Safi",
+      "ville": "Safi",
+      "stade": "Stade El Massira",
+      "joueurs": [
+        {
+          "nom": "Saidi",
+          "prenom": "Zakaria",
+          "poste": "GK",
+          "numero": 1,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2207018
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Soufiane",
+          "poste": "GK",
+          "numero": 2,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 1744875
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Youssef",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 23,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3963600
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Hamza",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4283430
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Ismail",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 31,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 2123102
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Mehdi",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 28,
+          "nationalite": "Mali",
+          "valeurMarchande": 2675808
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Soufiane",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 32,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 4801547
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Zakaria",
+          "poste": "MID",
+          "numero": 8,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3920016
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Anas",
+          "poste": "MID",
+          "numero": 9,
+          "age": 21,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 4368805
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Mehdi",
+          "poste": "MID",
+          "numero": 10,
+          "age": 32,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 5924735
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Soufiane",
+          "poste": "MID",
+          "numero": 11,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3332964
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Anas",
+          "poste": "MID",
+          "numero": 12,
+          "age": 19,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6855817
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Bilal",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 21,
+          "nationalite": "Mali",
+          "valeurMarchande": 5619328
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Hamza",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 23,
+          "nationalite": "Maroc",
+          "valeurMarchande": 8991168
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Anas",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 7406785
+        }
+      ]
+    },
+    {
+      "nom": "Moghreb Tétouan",
+      "ville": "Tétouan",
+      "stade": "Stade Saniat Rmel",
+      "joueurs": [
+        {
+          "nom": "El Amrani",
+          "prenom": "Mohamed",
+          "poste": "GK",
+          "numero": 1,
+          "age": 26,
+          "nationalite": "Mali",
+          "valeurMarchande": 2429658
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Zakaria",
+          "poste": "GK",
+          "numero": 2,
+          "age": 29,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 2428758
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Bilal",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 24,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2313229
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Soufiane",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 30,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 2347180
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Zakaria",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 26,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4945629
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Omar",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 27,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 4161418
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Mehdi",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 23,
+          "nationalite": "Mali",
+          "valeurMarchande": 2875216
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Ismail",
+          "poste": "MID",
+          "numero": 8,
+          "age": 24,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3980304
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Zakaria",
+          "poste": "MID",
+          "numero": 9,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3673396
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Soufiane",
+          "poste": "MID",
+          "numero": 10,
+          "age": 30,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 5202996
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Anas",
+          "poste": "MID",
+          "numero": 11,
+          "age": 26,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4608275
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 12,
+          "age": 19,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4920954
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Hamza",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 34,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5496377
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Omar",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5761717
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Ayoub",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 32,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 7340274
+        }
+      ]
+    },
+    {
+      "nom": "Ittihad Tanger",
+      "ville": "Tanger",
+      "stade": "Stade Ibn Batouta",
+      "joueurs": [
+        {
+          "nom": "Karimi",
+          "prenom": "Zakaria",
+          "poste": "GK",
+          "numero": 1,
+          "age": 30,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 1691462
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Achraf",
+          "poste": "GK",
+          "numero": 2,
+          "age": 28,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 2442615
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 23,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4217342
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Zakaria",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 28,
+          "nationalite": "Mali",
+          "valeurMarchande": 4736365
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Ayoub",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4020505
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Zakaria",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 23,
+          "nationalite": "Mali",
+          "valeurMarchande": 3930659
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 21,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4351637
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 8,
+          "age": 26,
+          "nationalite": "Mali",
+          "valeurMarchande": 5628863
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Ayoub",
+          "poste": "MID",
+          "numero": 9,
+          "age": 26,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4958666
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Mehdi",
+          "poste": "MID",
+          "numero": 10,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6655481
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Youssef",
+          "poste": "MID",
+          "numero": 11,
+          "age": 32,
+          "nationalite": "Mali",
+          "valeurMarchande": 3428219
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 12,
+          "age": 31,
+          "nationalite": "Mali",
+          "valeurMarchande": 4517399
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Achraf",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 27,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 6705414
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Hamza",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 22,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4924698
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Youssef",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6841432
+        }
+      ]
+    },
+    {
+      "nom": "Difaâ El Jadida",
+      "ville": "El Jadida",
+      "stade": "Stade El Abdi",
+      "joueurs": [
+        {
+          "nom": "Fahmi",
+          "prenom": "Zakaria",
+          "poste": "GK",
+          "numero": 1,
+          "age": 32,
+          "nationalite": "Mali",
+          "valeurMarchande": 1860706
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Hamza",
+          "poste": "GK",
+          "numero": 2,
+          "age": 29,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2556136
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Ismail",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 31,
+          "nationalite": "Mali",
+          "valeurMarchande": 2016612
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Achraf",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4483259
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Youssef",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 26,
+          "nationalite": "Mali",
+          "valeurMarchande": 4483167
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Ismail",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 21,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 2344730
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Hamza",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 20,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 2458796
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Ayoub",
+          "poste": "MID",
+          "numero": 8,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6801175
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Hamza",
+          "poste": "MID",
+          "numero": 9,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3010743
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Mohamed",
+          "poste": "MID",
+          "numero": 10,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6230448
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Mohamed",
+          "poste": "MID",
+          "numero": 11,
+          "age": 30,
+          "nationalite": "Mali",
+          "valeurMarchande": 5649466
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Zakaria",
+          "poste": "MID",
+          "numero": 12,
+          "age": 31,
+          "nationalite": "Mali",
+          "valeurMarchande": 3865350
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Ayoub",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 23,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 4449580
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Ayoub",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 22,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4899916
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Omar",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 29,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 6647072
+        }
+      ]
+    },
+    {
+      "nom": "Chabab Mohammedia",
+      "ville": "Mohammedia",
+      "stade": "Stade El Bachir",
+      "joueurs": [
+        {
+          "nom": "Bouzok",
+          "prenom": "Hamza",
+          "poste": "GK",
+          "numero": 1,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2759829
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Anas",
+          "poste": "GK",
+          "numero": 2,
+          "age": 25,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 2481512
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Youssef",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2678055
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Hamza",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 24,
+          "nationalite": "Mali",
+          "valeurMarchande": 3914795
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Soufiane",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3231223
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Bilal",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 30,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 3304321
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Bilal",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2006650
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 8,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4018780
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Soufiane",
+          "poste": "MID",
+          "numero": 9,
+          "age": 29,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 4243082
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Youssef",
+          "poste": "MID",
+          "numero": 10,
+          "age": 30,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 5725553
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Ayoub",
+          "poste": "MID",
+          "numero": 11,
+          "age": 21,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3062683
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Ayoub",
+          "poste": "MID",
+          "numero": 12,
+          "age": 22,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 5160207
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Youssef",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 20,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 8953653
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Mehdi",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5181080
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Achraf",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 20,
+          "nationalite": "Mali",
+          "valeurMarchande": 4965289
+        }
+      ]
+    },
+    {
+      "nom": "Youssoufia Berrechid",
+      "ville": "Berrechid",
+      "stade": "Stade Municipal de Berrechid",
+      "joueurs": [
+        {
+          "nom": "Fahmi",
+          "prenom": "Soufiane",
+          "poste": "GK",
+          "numero": 1,
+          "age": 22,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2152155
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Ismail",
+          "poste": "GK",
+          "numero": 2,
+          "age": 27,
+          "nationalite": "Mali",
+          "valeurMarchande": 1761521
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Achraf",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 31,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 3771837
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Mehdi",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 32,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 3034956
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Ismail",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 25,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 3935615
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Omar",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4970851
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Ayoub",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2527253
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Youssef",
+          "poste": "MID",
+          "numero": 8,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5644490
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Omar",
+          "poste": "MID",
+          "numero": 9,
+          "age": 24,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 5641414
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Hamza",
+          "poste": "MID",
+          "numero": 10,
+          "age": 22,
+          "nationalite": "Mali",
+          "valeurMarchande": 6284825
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Anas",
+          "poste": "MID",
+          "numero": 11,
+          "age": 31,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 4321195
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Hamza",
+          "poste": "MID",
+          "numero": 12,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4580071
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Zakaria",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6087985
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Ismail",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 22,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 5424590
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Hamza",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 22,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 6871586
+        }
+      ]
+    },
+    {
+      "nom": "Rapide Oued Zem",
+      "ville": "Oued Zem",
+      "stade": "Stade Municipal d'Oued Zem",
+      "joueurs": [
+        {
+          "nom": "Fahmi",
+          "prenom": "Youssef",
+          "poste": "GK",
+          "numero": 1,
+          "age": 28,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 1964037
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Hamza",
+          "poste": "GK",
+          "numero": 2,
+          "age": 24,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2989038
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Ismail",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 26,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 2253064
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Achraf",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 24,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2231734
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Hamza",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 32,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3034583
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 30,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 4560284
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Bilal",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 33,
+          "nationalite": "Mali",
+          "valeurMarchande": 3633998
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Youssef",
+          "poste": "MID",
+          "numero": 8,
+          "age": 29,
+          "nationalite": "Mali",
+          "valeurMarchande": 3166254
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Ayoub",
+          "poste": "MID",
+          "numero": 9,
+          "age": 24,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 6238087
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Anas",
+          "poste": "MID",
+          "numero": 10,
+          "age": 23,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5373801
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Soufiane",
+          "poste": "MID",
+          "numero": 11,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4528124
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Mehdi",
+          "poste": "MID",
+          "numero": 12,
+          "age": 23,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 3782855
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Zakaria",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 34,
+          "nationalite": "Maroc",
+          "valeurMarchande": 7642598
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Youssef",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6051380
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Soufiane",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5478351
+        }
+      ]
+    },
+    {
+      "nom": "Wydad Fès",
+      "ville": "Fès",
+      "stade": "Complexe Sportif de Fès",
+      "joueurs": [
+        {
+          "nom": "El Amrani",
+          "prenom": "Hamza",
+          "poste": "GK",
+          "numero": 1,
+          "age": 23,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 1798967
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Soufiane",
+          "poste": "GK",
+          "numero": 2,
+          "age": 24,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 2409156
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Ismail",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 24,
+          "nationalite": "Mali",
+          "valeurMarchande": 2371093
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Soufiane",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 22,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 4808953
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Anas",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 26,
+          "nationalite": "Mali",
+          "valeurMarchande": 4832072
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2707051
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Anas",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 32,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2022464
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Mehdi",
+          "poste": "MID",
+          "numero": 8,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5712570
+        },
+        {
+          "nom": "Rahimi",
+          "prenom": "Omar",
+          "poste": "MID",
+          "numero": 9,
+          "age": 21,
+          "nationalite": "Mali",
+          "valeurMarchande": 3457921
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Hamza",
+          "poste": "MID",
+          "numero": 10,
+          "age": 23,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6531236
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Ayoub",
+          "poste": "MID",
+          "numero": 11,
+          "age": 29,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4135410
+        },
+        {
+          "nom": "Zniti",
+          "prenom": "Hamza",
+          "poste": "MID",
+          "numero": 12,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6718732
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Ayoub",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 30,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 5845690
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Mohamed",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 21,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 4225475
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Hamza",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 20,
+          "nationalite": "Mali",
+          "valeurMarchande": 5372133
+        }
+      ]
+    },
+    {
+      "nom": "Jeunesse Sportive Soualem",
+      "ville": "Soualem",
+      "stade": "Stade Municipal de Soualem",
+      "joueurs": [
+        {
+          "nom": "Benali",
+          "prenom": "Achraf",
+          "poste": "GK",
+          "numero": 1,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 1813175
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Omar",
+          "poste": "GK",
+          "numero": 2,
+          "age": 34,
+          "nationalite": "Mali",
+          "valeurMarchande": 2277533
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 26,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2284462
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4095343
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Achraf",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 21,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 2042673
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 29,
+          "nationalite": "Maroc",
+          "valeurMarchande": 4457495
+        },
+        {
+          "nom": "Saidi",
+          "prenom": "Soufiane",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 22,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 4153889
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Bilal",
+          "poste": "MID",
+          "numero": 8,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3528559
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Ayoub",
+          "poste": "MID",
+          "numero": 9,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5536057
+        },
+        {
+          "nom": "Haddad",
+          "prenom": "Anas",
+          "poste": "MID",
+          "numero": 10,
+          "age": 24,
+          "nationalite": "Mali",
+          "valeurMarchande": 5181567
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Hamza",
+          "poste": "MID",
+          "numero": 11,
+          "age": 31,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3554013
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 12,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5422305
+        },
+        {
+          "nom": "Lahcen",
+          "prenom": "Youssef",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 32,
+          "nationalite": "Mali",
+          "valeurMarchande": 4421306
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Achraf",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 22,
+          "nationalite": "Sénégal",
+          "valeurMarchande": 8723182
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Anas",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 24,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6581162
+        }
+      ]
+    },
+    {
+      "nom": "Chabab Riadi Salmi",
+      "ville": "Salé",
+      "stade": "Stade Boubker Ammar",
+      "joueurs": [
+        {
+          "nom": "Bennani",
+          "prenom": "Soufiane",
+          "poste": "GK",
+          "numero": 1,
+          "age": 22,
+          "nationalite": "Tunisie",
+          "valeurMarchande": 1796864
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Mehdi",
+          "poste": "GK",
+          "numero": 2,
+          "age": 27,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2497146
+        },
+        {
+          "nom": "Karimi",
+          "prenom": "Ayoub",
+          "poste": "DEF",
+          "numero": 3,
+          "age": 24,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3824176
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Achraf",
+          "poste": "DEF",
+          "numero": 4,
+          "age": 31,
+          "nationalite": "Mali",
+          "valeurMarchande": 2500171
+        },
+        {
+          "nom": "Benali",
+          "prenom": "Zakaria",
+          "poste": "DEF",
+          "numero": 5,
+          "age": 24,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2348119
+        },
+        {
+          "nom": "Bennani",
+          "prenom": "Mohamed",
+          "poste": "DEF",
+          "numero": 6,
+          "age": 32,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3595302
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Mehdi",
+          "poste": "DEF",
+          "numero": 7,
+          "age": 30,
+          "nationalite": "Mali",
+          "valeurMarchande": 4211522
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 8,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 3205691
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Achraf",
+          "poste": "MID",
+          "numero": 9,
+          "age": 28,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5709982
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Ismail",
+          "poste": "MID",
+          "numero": 10,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 6794728
+        },
+        {
+          "nom": "El Amrani",
+          "prenom": "Youssef",
+          "poste": "MID",
+          "numero": 11,
+          "age": 30,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5354236
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Ismail",
+          "poste": "MID",
+          "numero": 12,
+          "age": 20,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5122904
+        },
+        {
+          "nom": "Bouzok",
+          "prenom": "Achraf",
+          "poste": "ATT",
+          "numero": 13,
+          "age": 24,
+          "nationalite": "Maroc",
+          "valeurMarchande": 8604641
+        },
+        {
+          "nom": "Fahmi",
+          "prenom": "Youssef",
+          "poste": "ATT",
+          "numero": 14,
+          "age": 28,
+          "nationalite": "Mali",
+          "valeurMarchande": 6901133
+        },
+        {
+          "nom": "Alaoui",
+          "prenom": "Mehdi",
+          "poste": "ATT",
+          "numero": 15,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 5935941
+        }
+      ]
+    }
+  ]
+}

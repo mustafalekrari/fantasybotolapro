@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.fantasy.controller.CreateEquipeImprovedController"
+            prefHeight="900" prefWidth="1400"
+            stylesheets="@styles/main.css">
+
+    <top>
+        <VBox>
+            <fx:include source="navbar.fxml"/>
+            
+            <!-- En-tête -->
+            <VBox styleClass="dashboard-header" spacing="10">
+                <HBox alignment="CENTER_LEFT" spacing="20">
+                    <VBox spacing="5" HBox.hgrow="ALWAYS">
+                        <Label text="⚽ Créer Mon Équipe Fantasy" styleClass="dashboard-title"/>
+                        <Label text="Sélectionnez 15 joueurs pour composer votre équipe" styleClass="dashboard-subtitle"/>
+                    </VBox>
+                    
+                    <Button text="✓ Créer l'Équipe" onAction="#onCreateEquipe" 
+                            styleClass="button-success" style="-fx-font-size: 16px; -fx-padding: 15 30;"/>
+                    <Button text="✗ Annuler" onAction="#onCancel" 
+                            styleClass="button-secondary" style="-fx-font-size: 14px; -fx-padding: 12 25;"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </top>
+
+    <center>
+        <HBox spacing="20" style="-fx-padding: 20; -fx-background-color: #f8fafc;">
+            
+            <!-- Panneau Gauche: Sélection -->
+            <VBox spacing="20" prefWidth="850" HBox.hgrow="ALWAYS">
+                
+                <!-- Nom de l'équipe -->
+                <VBox spacing="10" styleClass="card">
+                    <Label text="📝 Nom de l'Équipe" styleClass="card-header"/>
+                    <TextField fx:id="equipeNameField" promptText="Entrez le nom de votre équipe..." 
+                               style="-fx-font-size: 14px;"/>
+                </VBox>
+
+                <!-- Filtres -->
+                <HBox spacing="15" styleClass="card">
+                    <Label text="Filtrer:" style="-fx-font-weight: bold;"/>
+                    <ComboBox fx:id="positionFilter" promptText="Poste" prefWidth="120" onAction="#onFilterChange"/>
+                    <ComboBox fx:id="clubFilter" promptText="Club" prefWidth="200" onAction="#onFilterChange"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <TextField fx:id="searchField" promptText="🔍 Rechercher un joueur..." 
+                               prefWidth="250" onKeyReleased="#onSearch"/>
+                </HBox>
+
+                <!-- Grille de Joueurs Disponibles -->
+                <VBox spacing="10" styleClass="card" VBox.vgrow="ALWAYS">
+                    <Label text="👥 Joueurs Disponibles" styleClass="card-header"/>
+                    <ScrollPane fitToWidth="true" fitToHeight="true" prefHeight="600">
+                        <GridPane fx:id="availablePlayersGrid" hgap="15" vgap="15" style="-fx-padding: 10;"/>
+                    </ScrollPane>
+                </VBox>
+            </VBox>
+
+            <!-- Panneau Droit: Équipe Sélectionnée -->
+            <VBox spacing="20" prefWidth="500">
+                
+                <!-- Statistiques -->
+                <VBox spacing="15" styleClass="card">
+                    <Label text="📊 Composition" styleClass="card-header"/>
+                    
+                    <GridPane hgap="10" vgap="10">
+                        <!-- Budget -->
+                        <VBox spacing="5" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                            <Label text="💰 Budget" style="-fx-font-size: 12px; -fx-text-fill: #64748b;"/>
+                            <ProgressBar fx:id="budgetProgress" prefWidth="220" progress="1.0"/>
+                            <Label fx:id="budgetLabel" text="100M / 100M MAD" 
+                                   style="-fx-font-size: 13px; -fx-font-weight: bold;"/>
+                        </VBox>
+                        
+                        <!-- Joueurs -->
+                        <VBox spacing="5" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                            <Label text="👥 Joueurs" style="-fx-font-size: 12px; -fx-text-fill: #64748b;"/>
+                            <ProgressBar fx:id="playersProgress" prefWidth="220" progress="0.0"/>
+                            <Label fx:id="playersLabel" text="0 / 15 joueurs" 
+                                   style="-fx-font-size: 13px; -fx-font-weight: bold;"/>
+                        </VBox>
+                    </GridPane>
+                    
+                    <Separator/>
+                    
+                    <!-- Composition par poste -->
+                    <VBox spacing="8">
+                        <HBox spacing="10" alignment="CENTER_LEFT">
+                            <Label text="🧤 GK" style="-fx-min-width: 50; -fx-font-weight: bold;"/>
+                            <ProgressBar fx:id="gkProgress" prefWidth="150" progress="0.0"/>
+                            <Label fx:id="gkLabel" text="0/2" style="-fx-font-weight: bold;"/>
+                        </HBox>
+                        
+                        <HBox spacing="10" alignment="CENTER_LEFT">
+                            <Label text="🛡️ DEF" style="-fx-min-width: 50; -fx-font-weight: bold;"/>
+                            <ProgressBar fx:id="defProgress" prefWidth="150" progress="0.0"/>
+                            <Label fx:id="defLabel" text="0/5" style="-fx-font-weight: bold;"/>
+                        </HBox>
+                        
+                        <HBox spacing="10" alignment="CENTER_LEFT">
+                            <Label text="⚙️ MID" style="-fx-min-width: 50; -fx-font-weight: bold;"/>
+                            <ProgressBar fx:id="midProgress" prefWidth="150" progress="0.0"/>
+                            <Label fx:id="midLabel" text="0/5" style="-fx-font-weight: bold;"/>
+                        </HBox>
+                        
+                        <HBox spacing="10" alignment="CENTER_LEFT">
+                            <Label text="⚡ ATT" style="-fx-min-width: 50; -fx-font-weight: bold;"/>
+                            <ProgressBar fx:id="attProgress" prefWidth="150" progress="0.0"/>
+                            <Label fx:id="attLabel" text="0/3" style="-fx-font-weight: bold;"/>
+                        </HBox>
+                    </VBox>
+                </VBox>
+
+                <!-- Joueurs Sélectionnés -->
+                <VBox spacing="10" styleClass="card" VBox.vgrow="ALWAYS">
+                    <Label text="✓ Joueurs Sélectionnés" styleClass="card-header"/>
+                    <ScrollPane fitToWidth="true" fitToHeight="true" prefHeight="400">
+                        <VBox fx:id="selectedPlayersContainer" spacing="10" style="-fx-padding: 5;"/>
+                    </ScrollPane>
+                </VBox>
+
+                <!-- Règles -->
+                <VBox spacing="8" styleClass="card" style="-fx-background-color: #fef3c7;">
+                    <Label text="📋 Règles" style="-fx-font-weight: bold; -fx-font-size: 13px;"/>
+                    <Label text="• 15 joueurs: 2 GK, 5 DEF, 5 MID, 3 ATT" 
+                           style="-fx-font-size: 11px; -fx-text-fill: #78350f;"/>
+                    <Label text="• Budget maximum: 100M MAD" 
+                           style="-fx-font-size: 11px; -fx-text-fill: #78350f;"/>
+                    <Label text="• Maximum 3 joueurs par club" 
+                           style="-fx-font-size: 11px; -fx-text-fill: #78350f;"/>
+                </VBox>
+            </VBox>
+        </HBox>
+    </center>
+
+</BorderPane>

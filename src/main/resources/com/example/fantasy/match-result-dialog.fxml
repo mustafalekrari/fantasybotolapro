@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      spacing="10" style="-fx-padding: 15;">
+
+    <Label text="Saisir le résultat du match" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+    
+    <GridPane hgap="10" vgap="10">
+        <Label text="Équipe Domicile:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <Label fx:id="domicileLabel" GridPane.columnIndex="1" GridPane.rowIndex="0" style="-fx-font-weight: bold;"/>
+        
+        <Label text="Score Domicile:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <Spinner fx:id="scoreDomicileSpinner" GridPane.columnIndex="1" GridPane.rowIndex="1" 
+                 editable="true" prefWidth="100"/>
+        
+        <Label text="Équipe Extérieur:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <Label fx:id="exterieurLabel" GridPane.columnIndex="1" GridPane.rowIndex="2" style="-fx-font-weight: bold;"/>
+        
+        <Label text="Score Extérieur:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+        <Spinner fx:id="scoreExterieurSpinner" GridPane.columnIndex="1" GridPane.rowIndex="3" 
+                 editable="true" prefWidth="100"/>
+    </GridPane>
+    
+    <Separator/>
+    
+    <Label text="Statistiques des joueurs (optionnel)" style="-fx-font-weight: bold;"/>
+    <Label text="Sélectionnez un joueur pour ajouter ses statistiques:" style="-fx-font-size: 10;"/>
+    
+    <HBox spacing="10">
+        <ComboBox fx:id="joueurCombo" promptText="Sélectionner un joueur" prefWidth="200"/>
+        <Button text="Ajouter Stats" onAction="#onAddJoueurStats"/>
+    </HBox>
+    
+    <TableView fx:id="statsTable" prefHeight="200">
+        <columns>
+            <TableColumn fx:id="joueurColumn" text="Joueur" prefWidth="150"/>
+            <TableColumn fx:id="butsColumn" text="Buts" prefWidth="50"/>
+            <TableColumn fx:id="passesColumn" text="Passes" prefWidth="50"/>
+            <TableColumn fx:id="jaunesColumn" text="CJ" prefWidth="40"/>
+            <TableColumn fx:id="rougesColumn" text="CR" prefWidth="40"/>
+            <TableColumn fx:id="minutesColumn" text="Min" prefWidth="50"/>
+            <TableColumn fx:id="actionsColumn" text="Actions" prefWidth="80"/>
+        </columns>
+    </TableView>
+
+</VBox>

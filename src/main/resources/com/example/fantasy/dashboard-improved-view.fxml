@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.fantasy.controller.DashboardImprovedController"
+            prefHeight="900" prefWidth="1400"
+            stylesheets="@styles/main.css">
+
+    <top>
+        <VBox>
+            <fx:include source="navbar.fxml"/>
+            
+            <!-- En-tête Dashboard -->
+            <VBox styleClass="dashboard-header" spacing="10">
+                <HBox alignment="CENTER_LEFT" spacing="20">
+                    <VBox spacing="5" HBox.hgrow="ALWAYS">
+                        <Label fx:id="welcomeLabel" text="Bienvenue" styleClass="dashboard-title"/>
+                        <Label fx:id="subtitleLabel" text="Gérez votre équipe fantasy" styleClass="dashboard-subtitle"/>
+                    </VBox>
+                    
+                    <Button text="➕ Créer Équipe" onAction="#onCreateEquipe" 
+                            styleClass="button-success" style="-fx-font-size: 14px; -fx-padding: 12 25;"/>
+                    <Button text="👁 Voir Mon Équipe" onAction="#onViewEquipe" 
+                            styleClass="button" style="-fx-font-size: 14px; -fx-padding: 12 25;"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" fitToHeight="true" style="-fx-background-color: #f8fafc;">
+            <VBox spacing="25" style="-fx-padding: 25;">
+                
+                <!-- Stats Rapides -->
+                <GridPane hgap="20" vgap="20">
+                    <VBox styleClass="quick-stat-card" spacing="15" GridPane.columnIndex="0">
+                        <HBox spacing="15" alignment="CENTER_LEFT">
+                            <StackPane styleClass="quick-stat-icon">
+                                <Label text="⚽" style="-fx-font-size: 24px;"/>
+                            </StackPane>
+                            <VBox spacing="5">
+                                <Label fx:id="totalPointsLabel" text="0" styleClass="quick-stat-value"/>
+                                <Label text="Points Total" styleClass="quick-stat-label"/>
+                            </VBox>
+                        </HBox>
+                    </VBox>
+                    
+                    <VBox styleClass="quick-stat-card" spacing="15" GridPane.columnIndex="1">
+                        <HBox spacing="15" alignment="CENTER_LEFT">
+                            <StackPane styleClass="quick-stat-icon" style="-fx-background-color: #fef3c7;">
+                                <Label text="🏆" style="-fx-font-size: 24px;"/>
+                            </StackPane>
+                            <VBox spacing="5">
+                                <Label fx:id="rankingLabel" text="-" styleClass="quick-stat-value"/>
+                                <Label text="Classement" styleClass="quick-stat-label"/>
+                            </VBox>
+                        </HBox>
+                    </VBox>
+                    
+                    <VBox styleClass="quick-stat-card" spacing="15" GridPane.columnIndex="2">
+                        <HBox spacing="15" alignment="CENTER_LEFT">
+                            <StackPane styleClass="quick-stat-icon" style="-fx-background-color: #dcfce7;">
+                                <Label text="💰" style="-fx-font-size: 24px;"/>
+                            </StackPane>
+                            <VBox spacing="5">
+                                <Label fx:id="budgetLabel" text="100M" styleClass="quick-stat-value" style="-fx-font-size: 18px;"/>
+                                <Label text="Budget Restant" styleClass="quick-stat-label"/>
+                            </VBox>
+                        </HBox>
+                    </VBox>
+                    
+                    <VBox styleClass="quick-stat-card" spacing="15" GridPane.columnIndex="3">
+                        <HBox spacing="15" alignment="CENTER_LEFT">
+                            <StackPane styleClass="quick-stat-icon" style="-fx-background-color: #fce7f3;">
+                                <Label text="👥" style="-fx-font-size: 24px;"/>
+                            </StackPane>
+                            <VBox spacing="5">
+                                <Label fx:id="playersCountLabel" text="0/15" styleClass="quick-stat-value" style="-fx-font-size: 18px;"/>
+                                <Label text="Joueurs" styleClass="quick-stat-label"/>
+                            </VBox>
+                        </HBox>
+                    </VBox>
+                </GridPane>
+
+                <!-- Clubs et Joueurs -->
+                <HBox spacing="20" VBox.vgrow="ALWAYS">
+                    
+                    <!-- Liste des Clubs -->
+                    <VBox spacing="15" prefWidth="350" styleClass="card">
+                        <Label text="🏟️ Clubs de la Botola Pro" styleClass="card-header"/>
+                        <TextField fx:id="clubSearchField" promptText="🔍 Rechercher un club..." 
+                                   onKeyReleased="#onSearchClub"/>
+                        <ScrollPane fitToWidth="true" prefHeight="500">
+                            <VBox fx:id="clubsContainer" spacing="10" style="-fx-padding: 5;"/>
+                        </ScrollPane>
+                    </VBox>
+
+                    <!-- Joueurs du Club Sélectionné -->
+                    <VBox spacing="15" HBox.hgrow="ALWAYS" styleClass="card">
+                        <HBox alignment="CENTER_LEFT" spacing="15">
+                            <Label fx:id="selectedClubLabel" text="⭐ Sélectionnez un club" styleClass="card-header"/>
+                            <Region HBox.hgrow="ALWAYS"/>
+                            <ComboBox fx:id="positionFilter" promptText="Filtrer par poste" 
+                                     onAction="#onFilterPosition" prefWidth="150"/>
+                        </HBox>
+                        
+                        <ScrollPane fitToWidth="true" fitToHeight="true" prefHeight="500">
+                            <GridPane fx:id="playersGrid" hgap="15" vgap="15" style="-fx-padding: 5;"/>
+                        </ScrollPane>
+                    </VBox>
+                </HBox>
+
+                <!-- Actions Rapides -->
+                <HBox spacing="15" alignment="CENTER">
+                    <Button text="📊 Voir Classement" onAction="#onViewClassement" 
+                            styleClass="button" style="-fx-min-width: 180; -fx-padding: 12 20;"/>
+                    <Button text="🏆 Mes Ligues" onAction="#onViewLigues" 
+                            styleClass="button-warning" style="-fx-min-width: 180; -fx-padding: 12 20;"/>
+                    <Button text="📈 Statistiques" onAction="#onViewStats" 
+                            styleClass="button-secondary" style="-fx-min-width: 180; -fx-padding: 12 20;"/>
+                </HBox>
+
+            </VBox>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

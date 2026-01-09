@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.fantasy.controller.DashboardController"
+            prefHeight="800" prefWidth="1200">
+
+    <top>
+        <VBox>
+            <fx:include source="navbar.fxml"/>
+            <VBox style="-fx-background-color: #34495e; -fx-padding: 15;">
+                <HBox spacing="20" style="-fx-text-fill: white;">
+                    <Label fx:id="userLabel" style="-fx-text-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+                    <Label fx:id="pointsLabel" style="-fx-text-fill: white; -fx-font-size: 14;"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </top>
+
+    <left>
+        <VBox style="-fx-border-color: #bdc3c7; -fx-border-width: 0 1 0 0; -fx-padding: 10;" prefWidth="250">
+            <Label text="Clubs" style="-fx-font-size: 14; -fx-font-weight: bold;"/>
+            <ListView fx:id="clubListView" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="10" style="-fx-padding: 15;">
+            <TitledPane text="Joueurs du Club" collapsible="false">
+                <ListView fx:id="joueurListView" prefHeight="300"/>
+            </TitledPane>
+
+            <TitledPane text="Mes Équipes" collapsible="false" VBox.vgrow="ALWAYS">
+                <VBox spacing="10" style="-fx-padding: 10;">
+                    <ListView fx:id="equipeListView" VBox.vgrow="ALWAYS"/>
+                    <HBox spacing="5">
+                        <Button text="Créer Équipe" onAction="#onCreateEquipe" prefWidth="120"/>
+                        <Button text="Voir Mon Équipe" onAction="#onViewEquipe" prefWidth="120" style="-fx-background-color: #10b981;"/>
+                        <Button text="Voir Classement" onAction="#onViewClassement" prefWidth="120"/>
+                        <Button text="Mes Ligues" onAction="#onViewLigues" prefWidth="120"/>
+                    </HBox>
+                </VBox>
+            </TitledPane>
+
+            <HBox spacing="10" style="-fx-padding: 10;">
+                <Label fx:id="budgetLabel" style="-fx-font-size: 12;"/>
+                <Label fx:id="compositionLabel" style="-fx-font-size: 12;"/>
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

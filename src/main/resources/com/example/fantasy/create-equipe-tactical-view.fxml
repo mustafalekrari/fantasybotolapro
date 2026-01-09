@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.fantasy.controller.CreateEquipeTacticalController"
+            prefHeight="900" prefWidth="1400"
+            stylesheets="@styles/main.css">
+
+    <top>
+        <VBox>
+            <fx:include source="navbar.fxml"/>
+            
+            <VBox styleClass="dashboard-header" spacing="10">
+                <HBox alignment="CENTER_LEFT" spacing="20">
+                    <VBox spacing="5" HBox.hgrow="ALWAYS">
+                        <Label text="⚽ Créer Mon Équipe - Formation Tactique" styleClass="dashboard-title"/>
+                        <Label text="Cliquez sur chaque poste pour sélectionner un joueur" styleClass="dashboard-subtitle"/>
+                    </VBox>
+                    
+                    <Button text="✓ Valider l'Équipe" onAction="#onValidateEquipe" 
+                            styleClass="button-success" style="-fx-font-size: 16px; -fx-padding: 15 30;"/>
+                    <Button text="✗ Annuler" onAction="#onCancel" 
+                            styleClass="button-secondary" style="-fx-font-size: 14px; -fx-padding: 12 25;"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </top>
+
+    <center>
+        <StackPane>
+            <!-- ScrollPane pour rendre le contenu scrollable -->
+            <ScrollPane fitToWidth="true" fitToHeight="false" 
+                        style="-fx-background-color: transparent; -fx-background: transparent;">
+                <!-- Contenu principal -->
+                <HBox spacing="20" style="-fx-padding: 20; -fx-background-color: #f8fafc;">
+                    
+                    <!-- Terrain de Football -->
+                    <VBox spacing="20" HBox.hgrow="ALWAYS">
+                    
+                    <!-- Nom de l'équipe -->
+                    <VBox spacing="10" styleClass="card">
+                        <Label text="📝 Nom de l'Équipe" styleClass="card-header"/>
+                        <TextField fx:id="equipeNameField" promptText="Entrez le nom de votre équipe..." 
+                                   style="-fx-font-size: 14px;"/>
+                    </VBox>
+
+                    <!-- Terrain -->
+                    <StackPane styleClass="football-field" prefHeight="700" VBox.vgrow="ALWAYS">
+                        <!-- Lignes du terrain -->
+                        <Pane>
+                            <Line startX="0" startY="350" endX="900" endY="350" 
+                                  stroke="white" strokeWidth="2" opacity="0.5"/>
+                            <Circle centerX="450" centerY="350" radius="70" 
+                                    stroke="white" strokeWidth="2" fill="transparent" opacity="0.5"/>
+                            <Rectangle x="300" y="30" width="300" height="120" 
+                                      stroke="white" strokeWidth="2" fill="transparent" opacity="0.5"/>
+                            <Rectangle x="300" y="550" width="300" height="120" 
+                                      stroke="white" strokeWidth="2" fill="transparent" opacity="0.5"/>
+                        </Pane>
+                        
+                        <!-- Postes cliquables -->
+                        <VBox spacing="50" alignment="CENTER" style="-fx-padding: 40;">
+                            
+                            <!-- Gardien -->
+                            <HBox spacing="20" alignment="CENTER">
+                                <VBox fx:id="gk1" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="GK" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="gk1_name" text="Cliquez pour choisir" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                            </HBox>
+                            
+                            <!-- Défenseurs (4) -->
+                            <HBox spacing="30" alignment="CENTER">
+                                <VBox fx:id="def1" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="DEF" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="def1_name" text="Cliquez" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                                
+                                <VBox fx:id="def2" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="DEF" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="def2_name" text="Cliquez" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                                
+                                <VBox fx:id="def3" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="DEF" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="def3_name" text="Cliquez" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                                
+                                <VBox fx:id="def4" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="DEF" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="def4_name" text="Cliquez" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                            </HBox>
+                            
+                            <!-- Milieux (3) -->
+                            <HBox spacing="50" alignment="CENTER">
+                                <VBox fx:id="mid1" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="MID" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="mid1_name" text="Cliquez" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                                
+                                <VBox fx:id="mid2" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="MID" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="mid2_name" text="Cliquez" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                                
+                                <VBox fx:id="mid3" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="MID" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="mid3_name" text="Cliquez" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                            </HBox>
+                            
+                            <!-- Attaquants (3) -->
+                            <HBox spacing="50" alignment="CENTER">
+                                <VBox fx:id="att1" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="ATT" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="att1_name" text="Cliquez" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                                
+                                <VBox fx:id="att2" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="ATT" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="att2_name" text="Cliquez" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                                
+                                <VBox fx:id="att3" spacing="5" alignment="CENTER" styleClass="position-slot"
+                                      onMouseClicked="#onPositionClick" style="-fx-cursor: hand;">
+                                    <Label text="ATT" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+                                    <StackPane styleClass="player-slot">
+                                        <Label text="+" style="-fx-font-size: 24px; -fx-text-fill: white;"/>
+                                    </StackPane>
+                                    <Label fx:id="att3_name" text="Cliquez" 
+                                           style="-fx-text-fill: white; -fx-font-size: 10px;"/>
+                                </VBox>
+                            </HBox>
+                        </VBox>
+                    </StackPane>
+                </VBox>
+
+                <!-- Panneau Droit -->
+                <VBox spacing="20" prefWidth="400">
+                    
+                    <!-- Statistiques -->
+                    <VBox spacing="15" styleClass="card">
+                        <Label text="📊 Progression" styleClass="card-header"/>
+                        
+                        <VBox spacing="10">
+                            <HBox spacing="10" alignment="CENTER_LEFT">
+                                <Label text="💰 Budget" style="-fx-min-width: 80;"/>
+                                <ProgressBar fx:id="budgetProgress" prefWidth="200" progress="1.0"/>
+                            </HBox>
+                            <Label fx:id="budgetLabel" text="100M / 100M MAD" 
+                                   style="-fx-font-size: 13px; -fx-font-weight: bold;"/>
+                            
+                            <Separator/>
+                            
+                            <HBox spacing="10" alignment="CENTER_LEFT">
+                                <Label text="👥 Titulaires" style="-fx-min-width: 80;"/>
+                                <ProgressBar fx:id="startersProgress" prefWidth="200" progress="0.0"/>
+                            </HBox>
+                            <Label fx:id="startersLabel" text="0 / 11 joueurs" 
+                                   style="-fx-font-size: 13px; -fx-font-weight: bold;"/>
+                        </VBox>
+                    </VBox>
+
+                    <!-- Remplaçants -->
+                    <VBox spacing="10" styleClass="card">
+                        <Label text="🔄 Remplaçants (4)" styleClass="card-header"/>
+                        <Label text="1 GK + 1 DEF + 1 MID + 1 ATT" 
+                               style="-fx-font-size: 12px; -fx-text-fill: #64748b; -fx-font-weight: bold;"/>
+                        
+                        <VBox spacing="10">
+                            <HBox fx:id="sub1" spacing="10" alignment="CENTER_LEFT" styleClass="substitute-slot"
+                                  onMouseClicked="#onSubstituteClick" style="-fx-cursor: hand; -fx-padding: 10;">
+                                <Label text="GK" style="-fx-font-weight: bold; -fx-min-width: 35; -fx-background-color: #3b82f6; -fx-text-fill: white; -fx-padding: 3 8; -fx-background-radius: 4;"/>
+                                <Label fx:id="sub1_name" text="Cliquez pour choisir un gardien" style="-fx-font-size: 12px;"/>
+                            </HBox>
+                            
+                            <HBox fx:id="sub2" spacing="10" alignment="CENTER_LEFT" styleClass="substitute-slot"
+                                  onMouseClicked="#onSubstituteClick" style="-fx-cursor: hand; -fx-padding: 10;">
+                                <Label text="DEF" style="-fx-font-weight: bold; -fx-min-width: 35; -fx-background-color: #10b981; -fx-text-fill: white; -fx-padding: 3 8; -fx-background-radius: 4;"/>
+                                <Label fx:id="sub2_name" text="Cliquez pour choisir un défenseur" style="-fx-font-size: 12px;"/>
+                            </HBox>
+                            
+                            <HBox fx:id="sub3" spacing="10" alignment="CENTER_LEFT" styleClass="substitute-slot"
+                                  onMouseClicked="#onSubstituteClick" style="-fx-cursor: hand; -fx-padding: 10;">
+                                <Label text="MID" style="-fx-font-weight: bold; -fx-min-width: 35; -fx-background-color: #f59e0b; -fx-text-fill: white; -fx-padding: 3 8; -fx-background-radius: 4;"/>
+                                <Label fx:id="sub3_name" text="Cliquez pour choisir un milieu" style="-fx-font-size: 12px;"/>
+                            </HBox>
+                            
+                            <HBox fx:id="sub4" spacing="10" alignment="CENTER_LEFT" styleClass="substitute-slot"
+                                  onMouseClicked="#onSubstituteClick" style="-fx-cursor: hand; -fx-padding: 10;">
+                                <Label text="ATT" style="-fx-font-weight: bold; -fx-min-width: 35; -fx-background-color: #ef4444; -fx-text-fill: white; -fx-padding: 3 8; -fx-background-radius: 4;"/>
+                                <Label fx:id="sub4_name" text="Cliquez pour choisir un attaquant" style="-fx-font-size: 12px;"/>
+                            </HBox>
+                        </VBox>
+                    </VBox>
+
+                    <!-- Règles -->
+                    <VBox spacing="8" styleClass="card" style="-fx-background-color: #fef3c7;">
+                        <Label text="📋 Règles" style="-fx-font-weight: bold; -fx-font-size: 13px;"/>
+                        <Label text="• 11 titulaires (1-4-3-3)" 
+                               style="-fx-font-size: 11px; -fx-text-fill: #78350f;"/>
+                        <Label text="• 4 remplaçants (1 GK, 1 DEF, 1 MID, 1 ATT)" 
+                               style="-fx-font-size: 11px; -fx-text-fill: #78350f;"/>
+                        <Label text="• Budget maximum: 100M MAD" 
+                               style="-fx-font-size: 11px; -fx-text-fill: #78350f;"/>
+                        <Label text="• Maximum 3 joueurs par club" 
+                               style="-fx-font-size: 11px; -fx-text-fill: #78350f;"/>
+                    </VBox>
+                </VBox>
+            </HBox>
+            </ScrollPane>
+            
+            <!-- Panneau de sélection (overlay) -->
+            <StackPane fx:id="selectionPanel" visible="false" managed="false"
+                  style="-fx-background-color: rgba(0, 0, 0, 0.7);">
+                <HBox HBox.hgrow="ALWAYS">
+                    <Region HBox.hgrow="ALWAYS" onMouseClicked="#onCloseSelection"/>
+                    
+                    <!-- Panneau latéral droit -->
+                    <VBox spacing="15" style="-fx-background-color: white; -fx-padding: 20; -fx-min-width: 500; -fx-max-width: 500;">
+                        <HBox alignment="CENTER_LEFT" spacing="15">
+                            <Label fx:id="selectionTitle" text="Sélectionner un Joueur" 
+                                   style="-fx-font-size: 18px; -fx-font-weight: bold;" HBox.hgrow="ALWAYS"/>
+                            <Button text="✗" onAction="#onCloseSelection" 
+                                    style="-fx-background-color: #ef4444; -fx-text-fill: white; -fx-font-size: 16px; -fx-min-width: 35; -fx-min-height: 35;"/>
+                        </HBox>
+                        
+                        <Label fx:id="selectionSubtitle" text="Choisissez un joueur pour ce poste" 
+                               style="-fx-font-size: 13px; -fx-text-fill: #64748b;"/>
+                        
+                        <Separator/>
+                        
+                        <TextField fx:id="playerSearchField" promptText="🔍 Rechercher un joueur..." 
+                                   onKeyReleased="#onSearchPlayer"/>
+                        
+                        <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS" prefHeight="600">
+                            <VBox fx:id="playersListContainer" spacing="10" style="-fx-padding: 5;"/>
+                        </ScrollPane>
+                        
+                        <HBox spacing="10">
+                            <Button text="Retirer le joueur actuel" onAction="#onRemovePlayer" 
+                                    styleClass="button-danger" HBox.hgrow="ALWAYS"/>
+                        </HBox>
+                    </VBox>
+                </HBox>
+            </StackPane>
+        </StackPane>
+    </center>
+</BorderPane>

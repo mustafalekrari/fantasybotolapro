@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.fantasy.MainController"
+            prefHeight="700" prefWidth="1000">
+
+    <top>
+        <VBox style="-fx-background-color: #2c3e50; -fx-padding: 15;">
+            <Label text="Gestion Botola Pro Marocaine" style="-fx-text-fill: white; -fx-font-size: 24; -fx-font-weight: bold;"/>
+        </VBox>
+    </top>
+
+    <left>
+        <VBox style="-fx-border-color: #bdc3c7; -fx-border-width: 0 1 0 0;" prefWidth="250">
+            <Label text="Équipes" style="-fx-font-size: 16; -fx-font-weight: bold; -fx-padding: 10;"/>
+            <ListView fx:id="equipeListView" VBox.vgrow="ALWAYS"/>
+            <HBox spacing="5" style="-fx-padding: 10;">
+                <Button fx:id="addEquipeBtn" text="Ajouter" prefWidth="100" onAction="#onAddEquipe"/>
+                <Button fx:id="deleteEquipeBtn" text="Supprimer" prefWidth="100" onAction="#onDeleteEquipe"/>
+            </HBox>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="10" style="-fx-padding: 15;">
+            <TitledPane text="Détails de l'Équipe" collapsible="false">
+                <VBox spacing="8" style="-fx-padding: 10;">
+                    <HBox spacing="10">
+                        <Label text="Nom:" prefWidth="80"/>
+                        <TextField fx:id="nomEquipeField" prefWidth="200"/>
+                    </HBox>
+                    <HBox spacing="10">
+                        <Label text="Ville:" prefWidth="80"/>
+                        <TextField fx:id="villeField" prefWidth="200"/>
+                    </HBox>
+                    <HBox spacing="10">
+                        <Label text="Stade:" prefWidth="80"/>
+                        <TextField fx:id="stadeField" prefWidth="200"/>
+                    </HBox>
+                    <HBox spacing="10">
+                        <Label text="Entraîneur:" prefWidth="80"/>
+                        <TextField fx:id="entraineurField" prefWidth="200"/>
+                    </HBox>
+                    <HBox spacing="5">
+                        <Button fx:id="updateEquipeBtn" text="Mettre à jour" onAction="#onUpdateEquipe"/>
+                    </HBox>
+                </VBox>
+            </TitledPane>
+
+            <TitledPane text="Joueurs de l'Équipe" collapsible="false" VBox.vgrow="ALWAYS">
+                <VBox spacing="10" style="-fx-padding: 10;">
+                    <ListView fx:id="joueurListView" prefHeight="200" VBox.vgrow="ALWAYS"/>
+                    <HBox spacing="5">
+                        <Button fx:id="addJoueurBtn" text="Ajouter Joueur" onAction="#onAddJoueur"/>
+                        <Button fx:id="deleteJoueurBtn" text="Supprimer Joueur" onAction="#onDeleteJoueur"/>
+                    </HBox>
+                </VBox>
+            </TitledPane>
+        </VBox>
+    </center>
+
+</BorderPane>

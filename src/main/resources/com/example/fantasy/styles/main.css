@@ -1,0 +1,659 @@
+/* ===== COULEURS PRINCIPALES ===== */
+:root {
+    -fx-primary: #1e3a8a;
+    -fx-primary-dark: #1e40af;
+    -fx-secondary: #10b981;
+    -fx-accent: #f59e0b;
+    -fx-danger: #ef4444;
+    -fx-success: #22c55e;
+    -fx-background: #f8fafc;
+    -fx-surface: #ffffff;
+    -fx-text-primary: #1e293b;
+    -fx-text-secondary: #64748b;
+}
+
+/* ===== STYLES GÉNÉRAUX ===== */
+.root {
+    -fx-background-color: -fx-background;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    -fx-background-color: linear-gradient(to right, #1e3a8a, #3b82f6);
+    -fx-padding: 15 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0, 0, 2);
+}
+
+.navbar .label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.navbar .button {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 10 20;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+}
+
+.navbar .button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-border-color: white;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.navbar .button:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* ===== BOUTONS ===== */
+.button {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 10 20;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: #2563eb;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.button:pressed {
+    -fx-background-color: #1e40af;
+}
+
+.button-success {
+    -fx-background-color: #10b981;
+}
+
+.button-success:hover {
+    -fx-background-color: #059669;
+}
+
+.button-danger {
+    -fx-background-color: #ef4444;
+}
+
+.button-danger:hover {
+    -fx-background-color: #dc2626;
+}
+
+.button-warning {
+    -fx-background-color: #f59e0b;
+}
+
+.button-warning:hover {
+    -fx-background-color: #d97706;
+}
+
+.button-secondary {
+    -fx-background-color: #64748b;
+}
+
+.button-secondary:hover {
+    -fx-background-color: #475569;
+}
+
+/* ===== CARTES ===== */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 10, 0, 0, 2);
+}
+
+.card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 15, 0, 0, 4);
+}
+
+.card-header {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-primary;
+    -fx-padding: 0 0 15 0;
+}
+
+/* ===== TABLEAUX ===== */
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 10, 0, 0, 2);
+}
+
+.table-view .column-header {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: -fx-text-primary;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 12;
+}
+
+.table-view .table-cell {
+    -fx-padding: 10;
+    -fx-font-size: 13px;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #dbeafe;
+}
+
+/* ===== CHAMPS DE TEXTE ===== */
+.text-field, .text-area, .combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-border-width: 2;
+    -fx-padding: 10;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused, .text-area:focused, .combo-box:focused {
+    -fx-border-color: #3b82f6;
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.2), 5, 0, 0, 0);
+}
+
+/* ===== LISTES ===== */
+.list-view {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+}
+
+.list-cell {
+    -fx-padding: 12;
+    -fx-font-size: 13px;
+}
+
+.list-cell:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.list-cell:selected {
+    -fx-background-color: #dbeafe;
+    -fx-text-fill: #1e40af;
+}
+
+/* ===== BADGES ===== */
+.badge {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-background-radius: 12;
+    -fx-padding: 4 12;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.badge-success {
+    -fx-background-color: #10b981;
+}
+
+.badge-danger {
+    -fx-background-color: #ef4444;
+}
+
+.badge-warning {
+    -fx-background-color: #f59e0b;
+}
+
+.badge-info {
+    -fx-background-color: #06b6d4;
+}
+
+/* ===== STATS CARDS ===== */
+.stat-card {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -fx-background-radius: 12;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 10, 0, 0, 4);
+}
+
+.stat-card .label {
+    -fx-text-fill: white;
+}
+
+.stat-value {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.stat-label {
+    -fx-font-size: 14px;
+    -fx-opacity: 0.9;
+}
+
+/* ===== TERRAIN DE FOOTBALL ===== */
+.football-field {
+    -fx-background-color: linear-gradient(to bottom, #16a34a 0%, #15803d 100%);
+    -fx-background-radius: 12;
+    -fx-border-color: white;
+    -fx-border-width: 3;
+    -fx-border-radius: 12;
+    -fx-padding: 20;
+}
+
+.player-card {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 2);
+    -fx-cursor: hand;
+}
+
+.player-card:hover {
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 12, 0, 0, 4);
+}
+
+.player-name {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.player-position {
+    -fx-font-size: 9px;
+    -fx-text-fill: #64748b;
+}
+
+.player-points {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #10b981;
+}
+
+/* ===== CARTES JOUEURS DÉTAILLÉES ===== */
+.player-detail-card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-padding: 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 15, 0, 0, 5);
+    -fx-cursor: hand;
+}
+
+.player-detail-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 20, 0, 0, 8);
+    -fx-translate-y: -5;
+}
+
+.player-card-header {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -fx-background-radius: 16 16 0 0;
+    -fx-padding: 15;
+}
+
+.player-avatar {
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 50%;
+    -fx-min-width: 80;
+    -fx-min-height: 80;
+    -fx-max-width: 80;
+    -fx-max-height: 80;
+    -fx-border-color: white;
+    -fx-border-width: 3;
+    -fx-border-radius: 50%;
+}
+
+.player-card-body {
+    -fx-padding: 15;
+}
+
+.player-stat-row {
+    -fx-padding: 8 0;
+    -fx-border-color: #f1f5f9;
+    -fx-border-width: 0 0 1 0;
+}
+
+.player-stat-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748b;
+}
+
+.player-stat-value {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+/* ===== CLASSEMENT AMÉLIORÉ ===== */
+.ranking-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 10, 0, 0, 2);
+}
+
+.ranking-card:hover {
+    -fx-background-color: #f8fafc;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 12, 0, 0, 3);
+}
+
+.ranking-position {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-background-radius: 50%;
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-max-width: 40;
+    -fx-max-height: 40;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}
+
+.ranking-position-1 {
+    -fx-background-color: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+    -fx-text-fill: #1e293b;
+}
+
+.ranking-position-2 {
+    -fx-background-color: linear-gradient(135deg, #c0c0c0 0%, #e8e8e8 100%);
+    -fx-text-fill: #1e293b;
+}
+
+.ranking-position-3 {
+    -fx-background-color: linear-gradient(135deg, #cd7f32 0%, #e8a87c 100%);
+    -fx-text-fill: white;
+}
+
+.ranking-team-name {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.ranking-user-name {
+    -fx-font-size: 13px;
+    -fx-text-fill: #64748b;
+}
+
+.ranking-points {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #10b981;
+}
+
+/* ===== DASHBOARD AMÉLIORÉ ===== */
+.dashboard-header {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -fx-padding: 30;
+}
+
+.dashboard-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.dashboard-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(255, 255, 255, 0.9);
+}
+
+.quick-stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 3);
+}
+
+.quick-stat-icon {
+    -fx-background-color: #dbeafe;
+    -fx-background-radius: 12;
+    -fx-min-width: 50;
+    -fx-min-height: 50;
+    -fx-max-width: 50;
+    -fx-max-height: 50;
+}
+
+.quick-stat-value {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.quick-stat-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #64748b;
+}
+
+.club-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 0, 2);
+    -fx-cursor: hand;
+}
+
+.club-card:hover {
+    -fx-background-color: #f8fafc;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 12, 0, 0, 4);
+    -fx-translate-y: -3;
+}
+
+.club-logo {
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 50%;
+    -fx-min-width: 60;
+    -fx-min-height: 60;
+    -fx-max-width: 60;
+    -fx-max-height: 60;
+}
+
+.club-name {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e293b;
+}
+
+.club-city {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748b;
+}
+
+/* ===== POSTES CLIQUABLES (TERRAIN) ===== */
+.position-slot {
+    -fx-padding: 10;
+}
+
+.player-slot {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-background-radius: 50%;
+    -fx-min-width: 70;
+    -fx-min-height: 70;
+    -fx-max-width: 70;
+    -fx-max-height: 70;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 3);
+    -fx-border-color: #3b82f6;
+    -fx-border-width: 3;
+    -fx-border-radius: 50%;
+}
+
+.player-slot:hover {
+    -fx-background-color: rgba(59, 130, 246, 0.2);
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+    -fx-border-color: #10b981;
+}
+
+.player-slot-filled {
+    -fx-background-color: white;
+    -fx-border-color: #10b981;
+}
+
+.player-slot-filled:hover {
+    -fx-background-color: rgba(16, 185, 129, 0.1);
+    -fx-border-color: #ef4444;
+}
+
+.substitute-slot {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+}
+
+.substitute-slot:hover {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #3b82f6;
+}
+
+.substitute-slot-filled {
+    -fx-border-color: #10b981;
+    -fx-background-color: #f0fdf4;
+}
+
+/* ===== ANIMATIONS ===== */
+.fade-in {
+    -fx-opacity: 0;
+}
+
+/* ===== SCROLLBAR ===== */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #cbd5e1;
+    -fx-background-radius: 8;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #94a3b8;
+}
+
+/* ===== TABS ===== */
+.tab-pane {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+}
+
+.tab {
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 8 8 0 0;
+    -fx-padding: 12 20;
+}
+
+.tab:selected {
+    -fx-background-color: white;
+    -fx-border-color: #3b82f6;
+    -fx-border-width: 0 0 3 0;
+}
+
+.tab .tab-label {
+    -fx-text-fill: #64748b;
+    -fx-font-weight: 600;
+}
+
+.tab:selected .tab-label {
+    -fx-text-fill: #3b82f6;
+}
+
+/* ===== SPINNER ===== */
+.spinner {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-border-width: 2;
+}
+
+.spinner:focused {
+    -fx-border-color: #3b82f6;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-bar {
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 8;
+}
+
+.progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, #3b82f6, #8b5cf6);
+    -fx-background-radius: 8;
+}
+
+
+/* ===== NAVBAR BUTTONS STYLES ===== */
+.navbar-button {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 1);
+}
+
+.navbar-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.navbar-button:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.35);
+}
+
+.navbar-button-admin {
+    -fx-background-color: rgba(251, 191, 36, 0.9);
+    -fx-text-fill: #1e293b;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 5, 0, 0, 1);
+}
+
+.navbar-button-admin:hover {
+    -fx-background-color: rgba(251, 191, 36, 1);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.navbar-button-logout {
+    -fx-background-color: rgba(239, 68, 68, 0.9);
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 5, 0, 0, 1);
+}
+
+.navbar-button-logout:hover {
+    -fx-background-color: rgba(239, 68, 68, 1);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}

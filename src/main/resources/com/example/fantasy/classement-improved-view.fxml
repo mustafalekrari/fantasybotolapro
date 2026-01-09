@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.fantasy.controller.ClassementImprovedController"
+            prefHeight="900" prefWidth="1200"
+            stylesheets="@styles/main.css">
+
+    <top>
+        <VBox>
+            <fx:include source="navbar.fxml"/>
+            
+            <!-- En-tête Classement -->
+            <VBox styleClass="dashboard-header" spacing="10">
+                <HBox alignment="CENTER_LEFT" spacing="20">
+                    <VBox spacing="5" HBox.hgrow="ALWAYS">
+                        <Label text="🏆 Classement Général" styleClass="dashboard-title"/>
+                        <Label fx:id="seasonLabel" text="Saison 2024-2025" styleClass="dashboard-subtitle"/>
+                    </VBox>
+                    
+                    <VBox alignment="CENTER" spacing="5" style="-fx-background-color: rgba(255,255,255,0.2); -fx-background-radius: 12; -fx-padding: 15 25;">
+                        <Label text="Votre Position" style="-fx-text-fill: white; -fx-font-size: 12px;"/>
+                        <Label fx:id="userRankLabel" text="-" style="-fx-text-fill: white; -fx-font-size: 28px; -fx-font-weight: bold;"/>
+                    </VBox>
+                </HBox>
+            </VBox>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" fitToHeight="true" style="-fx-background-color: #f8fafc;">
+            <VBox spacing="25" style="-fx-padding: 25;">
+                
+                <!-- Filtres -->
+                <HBox spacing="15" alignment="CENTER_LEFT" styleClass="card">
+                    <Label text="Filtrer:" style="-fx-font-weight: bold;"/>
+                    <ComboBox fx:id="seasonFilter" promptText="Saison" prefWidth="150" onAction="#onFilterChange"/>
+                    <ComboBox fx:id="ligueFilter" promptText="Ligue" prefWidth="200" onAction="#onFilterChange"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <TextField fx:id="searchField" promptText="🔍 Rechercher..." prefWidth="250" onKeyReleased="#onSearch"/>
+                </HBox>
+
+                <!-- Podium (Top 3) -->
+                <HBox spacing="20" alignment="CENTER" style="-fx-padding: 20;">
+                    
+                    <!-- 2ème Place -->
+                    <VBox fx:id="secondPlace" spacing="10" alignment="CENTER" styleClass="card" 
+                          style="-fx-min-width: 250; -fx-padding: 20;">
+                        <Label text="🥈" style="-fx-font-size: 48px;"/>
+                        <StackPane styleClass="player-avatar" style="-fx-min-width: 100; -fx-min-height: 100; -fx-max-width: 100; -fx-max-height: 100;">
+                            <Label text="2" style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #94a3b8;"/>
+                        </StackPane>
+                        <Label fx:id="second_teamName" text="-" styleClass="ranking-team-name"/>
+                        <Label fx:id="second_userName" text="-" styleClass="ranking-user-name"/>
+                        <Label fx:id="second_points" text="0 pts" styleClass="ranking-points"/>
+                    </VBox>
+
+                    <!-- 1ère Place -->
+                    <VBox fx:id="firstPlace" spacing="10" alignment="CENTER" styleClass="card" 
+                          style="-fx-min-width: 280; -fx-padding: 25; -fx-translate-y: -20;">
+                        <Label text="👑" style="-fx-font-size: 56px;"/>
+                        <StackPane styleClass="player-avatar" style="-fx-min-width: 120; -fx-min-height: 120; -fx-max-width: 120; -fx-max-height: 120; -fx-background-color: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);">
+                            <Label text="1" style="-fx-font-size: 48px; -fx-font-weight: bold; -fx-text-fill: #1e293b;"/>
+                        </StackPane>
+                        <Label fx:id="first_teamName" text="-" styleClass="ranking-team-name" style="-fx-font-size: 18px;"/>
+                        <Label fx:id="first_userName" text="-" styleClass="ranking-user-name"/>
+                        <Label fx:id="first_points" text="0 pts" styleClass="ranking-points" style="-fx-font-size: 24px;"/>
+                    </VBox>
+
+                    <!-- 3ème Place -->
+                    <VBox fx:id="thirdPlace" spacing="10" alignment="CENTER" styleClass="card" 
+                          style="-fx-min-width: 250; -fx-padding: 20;">
+                        <Label text="🥉" style="-fx-font-size: 48px;"/>
+                        <StackPane styleClass="player-avatar" style="-fx-min-width: 100; -fx-min-height: 100; -fx-max-width: 100; -fx-max-height: 100;">
+                            <Label text="3" style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #cd7f32;"/>
+                        </StackPane>
+                        <Label fx:id="third_teamName" text="-" styleClass="ranking-team-name"/>
+                        <Label fx:id="third_userName" text="-" styleClass="ranking-user-name"/>
+                        <Label fx:id="third_points" text="0 pts" styleClass="ranking-points"/>
+                    </VBox>
+                </HBox>
+
+                <!-- Classement Complet -->
+                <VBox spacing="15" styleClass="card">
+                    <Label text="📋 Classement Complet" styleClass="card-header"/>
+                    <VBox fx:id="rankingContainer" spacing="10" style="-fx-padding: 10;"/>
+                </VBox>
+
+                <!-- Statistiques -->
+                <GridPane hgap="20" vgap="20">
+                    <VBox spacing="10" styleClass="card" GridPane.columnIndex="0">
+                        <Label text="🎯 Meilleure Équipe de la Semaine" styleClass="card-header"/>
+                        <VBox fx:id="bestTeamWeek" spacing="5" style="-fx-padding: 10;"/>
+                    </VBox>
+                    
+                    <VBox spacing="10" styleClass="card" GridPane.columnIndex="1">
+                        <Label text="📈 Plus Grande Progression" styleClass="card-header"/>
+                        <VBox fx:id="biggestRise" spacing="5" style="-fx-padding: 10;"/>
+                    </VBox>
+                    
+                    <VBox spacing="10" styleClass="card" GridPane.columnIndex="2">
+                        <Label text="⚡ Joueur le Plus Sélectionné" styleClass="card-header"/>
+                        <VBox fx:id="mostSelected" spacing="5" style="-fx-padding: 10;"/>
+                    </VBox>
+                </GridPane>
+
+            </VBox>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.fantasy.controller.CreateEquipeController"
+            prefHeight="800" prefWidth="1200">
+
+    <top>
+        <VBox>
+            <fx:include source="navbar.fxml"/>
+            <VBox style="-fx-background-color: #34495e; -fx-padding: 15;">
+                <Label text="Créer une Équipe Fantasy" style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight: bold;"/>
+                <Label text="Sélectionnez 15 joueurs: GK(2), DEF(5), MID(5), ATT(3)" style="-fx-text-fill: #ecf0f1; -fx-font-size: 12;"/>
+            </VBox>
+        </VBox>
+    </top>
+
+    <left>
+        <VBox spacing="15" style="-fx-padding: 15; -fx-border-color: #bdc3c7; -fx-border-width: 0 1 0 0;" prefWidth="350">
+            <TitledPane text="Informations de l'équipe" collapsible="false">
+                <VBox spacing="10" style="-fx-padding: 10;">
+                    <Label text="Nom de l'équipe:" style="-fx-font-weight: bold;"/>
+                    <TextField fx:id="equipeNameField" promptText="Entrez le nom de votre équipe" prefHeight="35"/>
+                </VBox>
+            </TitledPane>
+            
+            <TitledPane text="Filtrer les joueurs" collapsible="false">
+                <VBox spacing="10" style="-fx-padding: 10;">
+                    <Label text="Par poste:" style="-fx-font-weight: bold;"/>
+                    <ComboBox fx:id="positionFilter" prefWidth="320" prefHeight="35"/>
+                </VBox>
+            </TitledPane>
+            
+            <TitledPane text="Joueurs disponibles" collapsible="false" VBox.vgrow="ALWAYS">
+                <VBox spacing="10" style="-fx-padding: 10;">
+                    <ListView fx:id="availableJoueursList" VBox.vgrow="ALWAYS" prefHeight="300"/>
+                    <Button text="➕ Ajouter Joueur" onAction="#onAddJoueur" prefWidth="320" style="-fx-padding: 10; -fx-font-size: 12;"/>
+                </VBox>
+            </TitledPane>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 15;">
+            <TitledPane text="Équipe sélectionnée (15 joueurs)" collapsible="false" VBox.vgrow="ALWAYS">
+                <VBox spacing="10" style="-fx-padding: 10;">
+                    <ListView fx:id="selectedJoueursList" VBox.vgrow="ALWAYS"/>
+                    <Button text="➖ Retirer Joueur" onAction="#onRemoveJoueur" prefWidth="200" style="-fx-padding: 8;"/>
+                </VBox>
+            </TitledPane>
+            
+            <HBox spacing="15" style="-fx-padding: 15; -fx-background-color: #ecf0f1; -fx-border-radius: 5; -fx-border-color: #bdc3c7;">
+                <VBox spacing="5">
+                    <Label text="Budget:" style="-fx-font-weight: bold;"/>
+                    <Label fx:id="budgetLabel" style="-fx-font-size: 14; -fx-text-fill: #27ae60;"/>
+                </VBox>
+                <Separator orientation="VERTICAL"/>
+                <VBox spacing="5">
+                    <Label text="Composition:" style="-fx-font-weight: bold;"/>
+                    <Label fx:id="compositionLabel" style="-fx-font-size: 12;"/>
+                </VBox>
+            </HBox>
+            
+            <HBox spacing="10" style="-fx-padding: 10;">
+                <Button text="✓ Créer Équipe" onAction="#onCreateEquipe" prefWidth="200" style="-fx-padding: 12; -fx-font-size: 14; -fx-font-weight: bold; -fx-background-color: #27ae60; -fx-text-fill: white;"/>
+                <Button text="✕ Annuler" onAction="#onCancel" prefWidth="200" style="-fx-padding: 12; -fx-font-size: 14; -fx-background-color: #e74c3c; -fx-text-fill: white;"/>
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

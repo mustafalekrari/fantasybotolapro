@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur d'Images Par Défaut - Fantasy Football</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 900px;
+            width: 100%;
+        }
+        
+        h1 {
+            color: #1e293b;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        
+        .subtitle {
+            color: #64748b;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .card {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .card h2 {
+            color: #1e293b;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        
+        canvas {
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            margin: 15px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        button {
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin: 5px;
+        }
+        
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(59, 130, 246, 0.4);
+        }
+        
+        button:active {
+            transform: translateY(0);
+        }
+        
+        .success {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+        
+        .info {
+            background: #dbeafe;
+            border-left: 4px solid #3b82f6;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: left;
+        }
+        
+        .info h3 {
+            color: #1e40af;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .info p {
+            color: #1e293b;
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+        
+        .info code {
+            background: white;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #3b82f6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚽ Générateur d'Images Par Défaut</h1>
+        <p class="subtitle">Créez rapidement les images par défaut pour votre application Fantasy Football</p>
+        
+        <div class="grid">
+            <div class="card">
+                <h2>🏆 Logo Club Par Défaut</h2>
+                <canvas id="clubCanvas" width="200" height="200"></canvas>
+                <div>
+                    <button onclick="generateClubDefault()">Générer</button>
+                    <button class="success" onclick="downloadClubDefault()">Télécharger</button>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>👤 Photo Joueur Par Défaut</h2>
+                <canvas id="playerCanvas" width="300" height="400"></canvas>
+                <div>
+                    <button onclick="generatePlayerDefault()">Générer</button>
+                    <button class="success" onclick="downloadPlayerDefault()">Télécharger</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="info">
+            <h3>📋 Instructions</h3>
+            <p>1. Cliquez sur <strong>"Générer"</strong> pour créer l'image</p>
+            <p>2. Cliquez sur <strong>"Télécharger"</strong> pour sauvegarder l'image</p>
+            <p>3. Placez les images dans : <code>src/main/resources/images/default/</code></p>
+            <p>4. Noms des fichiers : <code>club_default.png</code> et <code>player_default.png</code></p>
+        </div>
+    </div>
+
+    <script>
+        // Générer l'image du club par défaut
+        function generateClubDefault() {
+            const canvas = document.getElementById('clubCanvas');
+            const ctx = canvas.getContext('2d');
+            
+            // Dégradé de fond
+            const gradient = ctx.createLinearGradient(0, 0, 0, 200);
+            gradient.addColorStop(0, '#3b82f6');
+            gradient.addColorStop(1, '#1e40af');
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, 200, 200);
+            
+            // Cercle blanc
+            ctx.fillStyle = 'white';
+            ctx.beginPath();
+            ctx.arc(100, 100, 70, 0, 2 * Math.PI);
+            ctx.fill();
+            
+            // Ombre du cercle
+            ctx.shadowColor = 'rgba(0, 0, 0, 0.2)';
+            ctx.shadowBlur = 10;
+            ctx.shadowOffsetX = 0;
+            ctx.shadowOffsetY = 4;
+            
+            // Cercle intérieur
+            ctx.fillStyle = '#f1f5f9';
+            ctx.beginPath();
+            ctx.arc(100, 100, 60, 0, 2 * Math.PI);
+            ctx.fill();
+            
+            // Réinitialiser l'ombre
+            ctx.shadowColor = 'transparent';
+            ctx.shadowBlur = 0;
+            ctx.shadowOffsetX = 0;
+            ctx.shadowOffsetY = 0;
+            
+            // Emoji ballon
+            ctx.font = 'bold 70px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('⚽', 100, 100);
+        }
+        
+        // Générer l'image du joueur par défaut
+        function generatePlayerDefault() {
+            const canvas = document.getElementById('playerCanvas');
+            const ctx = canvas.getContext('2d');
+            
+            // Dégradé de fond
+            const gradient = ctx.createLinearGradient(0, 0, 0, 400);
+            gradient.addColorStop(0, '#64748b');
+            gradient.addColorStop(1, '#475569');
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, 300, 400);
+            
+            // Cercle blanc pour l'avatar
+            ctx.fillStyle = 'white';
+            ctx.beginPath();
+            ctx.arc(150, 180, 90, 0, 2 * Math.PI);
+            ctx.fill();
+            
+            // Ombre du cercle
+            ctx.shadowColor = 'rgba(0, 0, 0, 0.3)';
+            ctx.shadowBlur = 15;
+            ctx.shadowOffsetX = 0;
+            ctx.shadowOffsetY = 5;
+            
+            // Cercle intérieur
+            ctx.fillStyle = '#f1f5f9';
+            ctx.beginPath();
+            ctx.arc(150, 180, 80, 0, 2 * Math.PI);
+            ctx.fill();
+            
+            // Réinitialiser l'ombre
+            ctx.shadowColor = 'transparent';
+            ctx.shadowBlur = 0;
+            ctx.shadowOffsetX = 0;
+            ctx.shadowOffsetY = 0;
+            
+            // Emoji joueur
+            ctx.font = 'bold 90px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('👤', 150, 180);
+            
+            // Texte "JOUEUR"
+            ctx.fillStyle = 'white';
+            ctx.font = 'bold 24px Arial';
+            ctx.fillText('JOUEUR', 150, 320);
+        }
+        
+        // Télécharger l'image du club
+        function downloadClubDefault() {
+            const canvas = document.getElementById('clubCanvas');
+            const link = document.createElement('a');
+            link.download = 'club_default.png';
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+        }
+        
+        // Télécharger l'image du joueur
+        function downloadPlayerDefault() {
+            const canvas = document.getElementById('playerCanvas');
+            const link = document.createElement('a');
+            link.download = 'player_default.png';
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+        }
+        
+        // Générer automatiquement au chargement
+        window.onload = function() {
+            generateClubDefault();
+            generatePlayerDefault();
+        };
+    </script>
+</body>
+</html>

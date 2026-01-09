@@ -1,0 +1,110 @@
+{
+  "clubs": [
+    {
+      "nom": "Raja Casablanca",
+      "ville": "Casablanca",
+      "stade": "Stade Mohamed V",
+      "joueurs": [
+        {
+          "nom": "",
+          "prenom": "",
+          "poste": "GK",
+          "numero": 1,
+          "age": 25,
+          "nationalite": "Maroc",
+          "valeurMarchande": 2000000
+        }
+      ]
+    },
+    {
+      "nom": "Wydad Casablanca",
+      "ville": "Casablanca",
+      "stade": "Stade Mohamed V",
+      "joueurs": []
+    },
+    {
+      "nom": "FAR Rabat",
+      "ville": "Rabat",
+      "stade": "Stade Moulay Abdellah",
+      "joueurs": []
+    },
+    {
+      "nom": "Renaissance Berkane",
+      "ville": "Berkane",
+      "stade": "Stade Municipal de Berkane",
+      "joueurs": []
+    },
+    {
+      "nom": "Maghreb Fès",
+      "ville": "Fès",
+      "stade": "Complexe Sportif de Fès",
+      "joueurs": []
+    },
+    {
+      "nom": "Hassania Agadir",
+      "ville": "Agadir",
+      "stade": "Stade Adrar",
+      "joueurs": []
+    },
+    {
+      "nom": "Olympique Safi",
+      "ville": "Safi",
+      "stade": "Stade El Massira",
+      "joueurs": []
+    },
+    {
+      "nom": "Moghreb Tétouan",
+      "ville": "Tétouan",
+      "stade": "Stade Saniat Rmel",
+      "joueurs": []
+    },
+    {
+      "nom": "Ittihad Tanger",
+      "ville": "Tanger",
+      "stade": "Stade Ibn Batouta",
+      "joueurs": []
+    },
+    {
+      "nom": "Difaâ El Jadida",
+      "ville": "El Jadida",
+      "stade": "Stade El Abdi",
+      "joueurs": []
+    },
+    {
+      "nom": "Chabab Mohammedia",
+      "ville": "Mohammedia",
+      "stade": "Stade El Bachir",
+      "joueurs": []
+    },
+    {
+      "nom": "Youssoufia Berrechid",
+      "ville": "Berrechid",
+      "stade": "Stade Municipal de Berrechid",
+      "joueurs": []
+    },
+    {
+      "nom": "Rapide Oued Zem",
+      "ville": "Oued Zem",
+      "stade": "Stade Municipal d'Oued Zem",
+      "joueurs": []
+    },
+    {
+      "nom": "Wydad Fès",
+      "ville": "Fès",
+      "stade": "Complexe Sportif de Fès",
+      "joueurs": []
+    },
+    {
+      "nom": "Jeunesse Sportive Soualem",
+      "ville": "Soualem",
+      "stade": "Stade Municipal de Soualem",
+      "joueurs": []
+    },
+    {
+      "nom": "Chabab Riadi Salmi",
+      "ville": "Salé",
+      "stade": "Stade Boubker Ammar",
+      "joueurs": []
+    }
+  ]
+}

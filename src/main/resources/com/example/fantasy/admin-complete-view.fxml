@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.fantasy.controller.AdminCompleteController"
+            prefHeight="900" prefWidth="1400">
+
+    <top>
+        <VBox>
+            <fx:include source="navbar.fxml"/>
+            <VBox style="-fx-background-color: #34495e; -fx-padding: 15;">
+                <Label text="Panneau d'Administration" style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight: bold;"/>
+                <Label fx:id="statsLabel" style="-fx-text-fill: white; -fx-font-size: 12;"/>
+            </VBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TabPane tabClosingPolicy="UNAVAILABLE">
+            <!-- Onglet Utilisateurs -->
+            <Tab text="Utilisateurs">
+                <VBox spacing="10" style="-fx-padding: 15;">
+                    <HBox spacing="10">
+                        <Button text="Ajouter Utilisateur" onAction="#onAddUser" prefWidth="150"/>
+                        <Button text="Rafraîchir" onAction="#onRefreshUsers" prefWidth="150"/>
+                    </HBox>
+                    <TableView fx:id="usersTable" VBox.vgrow="ALWAYS">
+                        <columns>
+                            <TableColumn fx:id="userIdColumn" text="ID" prefWidth="100"/>
+                            <TableColumn fx:id="userEmailColumn" text="Email" prefWidth="200"/>
+                            <TableColumn fx:id="userPseudoColumn" text="Pseudo" prefWidth="150"/>
+                            <TableColumn fx:id="userRoleColumn" text="Rôle" prefWidth="100"/>
+                            <TableColumn fx:id="userPointsColumn" text="Points" prefWidth="100"/>
+                            <TableColumn fx:id="userActifColumn" text="Actif" prefWidth="80"/>
+                            <TableColumn fx:id="userActionsColumn" text="Actions" prefWidth="150"/>
+                        </columns>
+                    </TableView>
+                </VBox>
+            </Tab>
+
+            <!-- Onglet Clubs -->
+            <Tab text="Clubs">
+                <VBox spacing="10" style="-fx-padding: 15;">
+                    <HBox spacing="10">
+                        <Button text="Ajouter Club" onAction="#onAddClub" prefWidth="150"/>
+                        <Button text="Rafraîchir" onAction="#onRefreshClubs" prefWidth="150"/>
+                    </HBox>
+                    <TableView fx:id="clubsTable" VBox.vgrow="ALWAYS">
+                        <columns>
+                            <TableColumn fx:id="clubIdColumn" text="ID" prefWidth="100"/>
+                            <TableColumn fx:id="clubNomColumn" text="Nom" prefWidth="200"/>
+                            <TableColumn fx:id="clubVilleColumn" text="Ville" prefWidth="150"/>
+                            <TableColumn fx:id="clubStadeColumn" text="Stade" prefWidth="150"/>
+                            <TableColumn fx:id="clubEntraineurColumn" text="Entraîneur" prefWidth="150"/>
+                            <TableColumn fx:id="clubActionsColumn" text="Actions" prefWidth="150"/>
+                        </columns>
+                    </TableView>
+                </VBox>
+            </Tab>
+
+            <!-- Onglet Joueurs -->
+            <Tab text="Joueurs">
+                <VBox spacing="10" style="-fx-padding: 15;">
+                    <HBox spacing="10">
+                        <Button text="Ajouter Joueur" onAction="#onAddJoueur" prefWidth="150"/>
+                        <ComboBox fx:id="clubFilter" promptText="Filtrer par club" prefWidth="200"/>
+                        <Button text="Rafraîchir" onAction="#onRefreshJoueurs" prefWidth="150"/>
+                    </HBox>
+                    <TableView fx:id="joueursTable" VBox.vgrow="ALWAYS">
+                        <columns>
+                            <TableColumn fx:id="joueurIdColumn" text="ID" prefWidth="80"/>
+                            <TableColumn fx:id="joueurNomColumn" text="Nom" prefWidth="120"/>
+                            <TableColumn fx:id="joueurPrenomColumn" text="Prénom" prefWidth="120"/>
+                            <TableColumn fx:id="joueurClubColumn" text="Club" prefWidth="120"/>
+                            <TableColumn fx:id="joueurPosteColumn" text="Poste" prefWidth="80"/>
+                            <TableColumn fx:id="joueurNumeroColumn" text="N°" prefWidth="50"/>
+                            <TableColumn fx:id="joueurAgeColumn" text="Âge" prefWidth="50"/>
+                            <TableColumn fx:id="joueurValeurColumn" text="Valeur" prefWidth="100"/>
+                            <TableColumn fx:id="joueurStatutColumn" text="Statut" prefWidth="100"/>
+                            <TableColumn fx:id="joueurActionsColumn" text="Actions" prefWidth="100"/>
+                        </columns>
+                    </TableView>
+                </VBox>
+            </Tab>
+
+            <!-- Onglet Équipes Fantasy -->
+            <Tab text="Équipes Fantasy">
+                <VBox spacing="10" style="-fx-padding: 15;">
+                    <HBox spacing="10">
+                        <Button text="Rafraîchir" onAction="#onRefreshEquipes" prefWidth="150"/>
+                    </HBox>
+                    <TableView fx:id="equipesTable" VBox.vgrow="ALWAYS">
+                        <columns>
+                            <TableColumn fx:id="equipeIdColumn" text="ID" prefWidth="100"/>
+                            <TableColumn fx:id="equipeNomColumn" text="Nom" prefWidth="150"/>
+                            <TableColumn fx:id="equipeUtilisateurColumn" text="Utilisateur" prefWidth="150"/>
+                            <TableColumn fx:id="equipeBudgetColumn" text="Budget" prefWidth="120"/>
+                            <TableColumn fx:id="equipePointsColumn" text="Points" prefWidth="100"/>
+                            <TableColumn fx:id="equipeSaisonColumn" text="Saison" prefWidth="100"/>
+                            <TableColumn fx:id="equipeActionsColumn" text="Actions" prefWidth="100"/>
+                        </columns>
+                    </TableView>
+                </VBox>
+            </Tab>
+
+            <!-- Onglet Matchs -->
+            <Tab text="Matchs">
+                <VBox spacing="10" style="-fx-padding: 15;">
+                    <HBox spacing="10">
+                        <Button text="Créer Match" onAction="#onAddMatch" prefWidth="150"/>
+                        <Button text="Rafraîchir" onAction="#onRefreshMatchs" prefWidth="150"/>
+                    </HBox>
+                    <TableView fx:id="matchsTable" VBox.vgrow="ALWAYS">
+                        <columns>
+                            <TableColumn fx:id="matchIdColumn" text="ID" prefWidth="100"/>
+                            <TableColumn fx:id="matchDomicileColumn" text="Domicile" prefWidth="150"/>
+                            <TableColumn fx:id="matchExterieurColumn" text="Extérieur" prefWidth="150"/>
+                            <TableColumn fx:id="matchScoreColumn" text="Score" prefWidth="100"/>
+                            <TableColumn fx:id="matchDateColumn" text="Date" prefWidth="150"/>
+                            <TableColumn fx:id="matchActionsColumn" text="Actions" prefWidth="100"/>
+                        </columns>
+                    </TableView>
+                </VBox>
+            </Tab>
+        </TabPane>
+    </center>
+
+</BorderPane>
